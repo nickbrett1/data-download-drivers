@@ -286,7 +286,7 @@ cat > "$MANAGED_BODY" <<'GOOSECFGBODYEOF'
     type: streamable_http
     name: mcphub-dev
     enabled: true
-    uri: http://ryzen:8781/mcp/dev
+    uri: http://hub:8781/mcp/dev
     timeout: 300
 GOOSECFGBODYEOF
 
@@ -298,7 +298,7 @@ extensions:
     type: streamable_http
     name: mcphub-dev
     enabled: true
-    uri: http://ryzen:8781/mcp/dev
+    uri: http://hub:8781/mcp/dev
     timeout: 300
 GOOSECFGEOF
     echo "INFO: Wrote project goose config (MCPHub dev group + local/remote exceptions)."
